@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar{
+    position: sticky;
+    top: 0px;
+    height: 60px;
+    background-color: rgba(27, 6, 6, 0.973);
+    border-bottom: 1px solid #ddd;
+    z-index: 1000;
+    background-color: black;
+}
+
+.logo{
+    display: inline-block;
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    /* transform: translate(-50%); */
+    font-weight: bold;
+    color: white;
+}
+
+.menu{
+        display: inline-block;
+        position: absolute;
+        list-style: none;
+        right: 20px;
+        top: 50%;
+}
+
+.menu li{
+    display: inline-block;
+    margin-left: 15px;
+    cursor: pointer;
+    color: white;
+}
+
+p{
+    text-align: justify;
+}
